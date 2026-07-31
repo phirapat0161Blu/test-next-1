@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Your Portfolio — Creative Developer',
-  description: 'A clean portfolio website layout designed for personal branding, projects, skills, and contact information.',
-  keywords: ['portfolio', 'developer portfolio', 'frontend developer', 'ui design'],
+  title: 'Phirapat Sutthapanya | Thai & English Portfolio',
+  description: 'A bilingual Thai-English portfolio website for personal branding, projects, skills, and contact information.',
+  keywords: ['portfolio', 'thai portfolio', 'english portfolio', 'frontend developer', 'ui design'],
   openGraph: {
-    title: 'Your Portfolio — Creative Developer',
-    description: 'A clean portfolio website layout designed for personal branding, projects, skills, and contact information.',
+    title: 'Phirapat Sutthapanya | Thai & English Portfolio',
+    description: 'A bilingual Thai-English portfolio website for personal branding, projects, skills, and contact information.',
     type: 'website',
   },
 };

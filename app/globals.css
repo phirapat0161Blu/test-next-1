@@ -137,6 +137,20 @@ a {
   margin-bottom: 20px;
 }
 
+.hero-role {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: -4px;
+  margin-bottom: 10px;
+}
+
+.hero-role {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: -4px;
+  margin-bottom: 10px;
+}
+
 .eyebrow {
   display: inline-block;
   font-size: 0.78rem;

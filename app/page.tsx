@@ -1,8 +1,16 @@
 // app/page.tsx
+const profile = {
+  name: 'Phirapat Sutthapanya',
+  role: 'Designer & Frontend Developer / นักออกแบบและนักพัฒนา Frontend',
+  summary:
+    'Creating thoughtful digital experiences with clarity, warmth, and modern structure. / สร้างประสบการณ์ดิจิทัลที่ชัดเจน อบอุ่น และมีเอกลักษณ์.',
+  email: 'you@email.com',
+};
+
 const features = [
   {
-    title: 'Editorial Craft',
-    description: 'Every section is shaped with intention, rhythm, and a little attitude.',
+    title: 'Editorial Craft / ศิลปะการเล่าเรื่อง',
+    description: 'Every section is shaped with intention, rhythm, and a little attitude. / ทุกส่วนถูกออกแบบอย่างมีจุดมุ่งหมายและมีลมลื่นของการเล่าเรื่อง.',
     icon: (
       <svg viewBox="0 0 24 24" className="icon" fill="none" stroke="currentColor" strokeWidth="1.8">
         <path d="M5 7h14M5 12h14M5 17h10" strokeLinecap="round" />
@@ -10,8 +18,8 @@ const features = [
     ),
   },
   {
-    title: 'Bold Presence',
-    description: 'Confident messaging, refined spacing, and a stronger first impression.',
+    title: 'Bold Presence / เอกลักษณ์ที่ชัดเจน',
+    description: 'Confident messaging, refined spacing, and a stronger first impression. / สื่อสารอย่างมั่นใจด้วยพื้นที่วางองค์ประกอบที่เรียบง่ายและสร้างแรงบันดาลใจ.',
     icon: (
       <svg viewBox="0 0 24 24" className="icon" fill="none" stroke="currentColor" strokeWidth="1.8">
         <path d="M12 4v16M4 12h16" strokeLinecap="round" />
@@ -20,8 +28,8 @@ const features = [
     ),
   },
   {
-    title: 'Smart Structure',
-    description: 'Built to guide the eye, hold attention, and keep the story moving.',
+    title: 'Smart Structure / โครงสร้างที่ชาญฉลาด',
+    description: 'Built to guide the eye, hold attention, and keep the story moving. / ออกแบบให้สายตาไหลลื่นและทำให้ผู้ชมติดตามเนื้อหาได้อย่างง่ายดาย.',
     icon: (
       <svg viewBox="0 0 24 24" className="icon" fill="none" stroke="currentColor" strokeWidth="1.8">
         <rect x="4" y="5" width="16" height="14" rx="2" />
@@ -32,59 +40,59 @@ const features = [
 ];
 
 const aboutHighlights = [
-  'Creative thinker with a strong editorial eye',
-  'Comfortable shaping both visual language and user flow',
-  'Interested in thoughtful, high-impact digital storytelling',
+  'Creative thinker with a strong editorial eye / คิดสร้างสรรค์และมีความละเอียดในรายละเอียด',
+  'Comfortable shaping both visual language and user flow / เข้าใจทั้งภาษาเชิงภาพและการไหลของผู้ใช้',
+  'Interested in thoughtful, high-impact digital storytelling / สนใจเล่าเรื่องผ่านเว็บไซต์และประสบการณ์ดิจิทัลอย่างมีคุณค่า',
 ];
 
-const skills = ['UI Design', 'Frontend Development', 'Brand Systems', 'Interaction Design', 'Responsive Layouts', 'Design Thinking'];
+const skills = ['UI Design / ออกแบบ UI', 'Frontend Development / พัฒนา Frontend', 'Brand Systems / ระบบแบรนด์', 'Interaction Design / ออกแบบปฏิสัมพันธ์', 'Responsive Layouts / Layout ที่ตอบสนองทุกอุปกรณ์', 'Design Thinking / การคิดเชิงออกแบบ'];
 
 const projects = [
   {
-    title: 'Editorial Landing Experience',
-    summary: 'A high-contrast one-page experience designed to feel immediate, memorable, and confidently crafted.',
+    title: 'Editorial Landing Experience / ประสบการณ์ Landing แบบนิตยสาร',
+    summary: 'A high-contrast one-page experience designed to feel immediate, memorable, and confidently crafted. / ประสบการณ์หน้าเดียวที่คมชัดและน่าจดจำด้วยความมั่นใจ.',
     link: '#contact',
   },
   {
-    title: 'Product Storytelling Site',
-    summary: 'An interface focused on clarity, rhythm, and conversion without losing personality.',
+    title: 'Product Storytelling Site / เว็บไซต์เล่าเรื่องผลิตภัณฑ์',
+    summary: 'An interface focused on clarity, rhythm, and conversion without losing personality. / อินเทอร์เฟซที่เน้นความชัดเจน ความสอดคล้อง และการสร้างความน่าสนใจโดยไม่สูญเสียเอกลักษณ์.',
     link: '#contact',
   },
   {
-    title: 'Visual Identity System',
-    summary: 'A modular design system built to carry a brand across web, social, and product touchpoints.',
+    title: 'Visual Identity System / ระบบเอกลักษณ์ภาพ',
+    summary: 'A modular design system built to carry a brand across web, social, and product touchpoints. / ระบบออกแบบที่ช่วยให้แบรนด์สื่อสารได้สม่ำเสมอทั้งบนเว็บ โซเชียล และผลิตภัณฑ์.',
     link: '#contact',
   },
 ];
 
 const activities = [
   {
-    title: 'Design Critique Sessions',
-    detail: 'Sharing thoughtful feedback and exploring new directions with fellow creatives.',
+    title: 'Design Critique Sessions / การแลกเปลี่ยนความคิดเห็นเชิงออกแบบ',
+    detail: 'Sharing thoughtful feedback and exploring new directions with fellow creatives. / แลกเปลี่ยนความคิดเห็นและค้นหาทิศทางใหม่ ๆ กับเพื่อนนักสร้างสรรค์.',
   },
   {
-    title: 'Workshop & Speaking',
-    detail: 'Leading conversations around interface clarity, editorial design, and modern web craft.',
+    title: 'Workshop & Speaking / การสอนและการพูดในที่สาธารณะ',
+    detail: 'Leading conversations around interface clarity, editorial design, and modern web craft. / นำเสนอแนวคิดเรื่องความชัดเจนของอินเทอร์เฟซ การออกแบบแบบนิตยสาร และงานเว็บยุคใหม่.',
   },
   {
-    title: 'Continuous Practice',
-    detail: 'Building personal experiments that sharpen both visual taste and technical precision.',
+    title: 'Continuous Practice / ฝึกฝนอย่างต่อเนื่อง',
+    detail: 'Building personal experiments that sharpen both visual taste and technical precision. / ทดลองงานส่วนตัวเพื่อพัฒนาทั้งรสชาติในการออกแบบและความแม่นยำทางเทคนิค.',
   },
 ];
 
 const testimonials = [
   {
-    quote: 'Sharp, stylish, and wonderfully unafraid to have a point of view.',
+    quote: 'Sharp, stylish, and wonderfully unafraid to have a point of view. / สะดุดตา มีสไตล์ และกล้าพูดในแบบของตัวเอง.',
     name: 'Mina Vale',
     role: 'Brand Lead',
   },
   {
-    quote: 'It feels like a magazine cover that actually knows how to convert.',
+    quote: 'It feels like a magazine cover that actually knows how to convert. / รู้สึกเหมือนหน้าปกนิตยสารที่ทำให้ผู้คนอยากติดตามต่อ.',
     name: 'Theo Mercer',
     role: 'Founder',
   },
   {
-    quote: 'The kind of design that makes a room pause and pay attention.',
+    quote: 'The kind of design that makes a room pause and pay attention. / ประเภทของงานออกแบบที่ทำให้คนหยุดและให้ความสนใจ.',
     name: 'Nora Bell',
     role: 'Creative Director',
   },
@@ -100,27 +108,26 @@ export default function Home() {
   return (
     <main className="page-shell">
       <header className="topbar">
-        <a href="#top" className="brand-mark">ATELIER</a>
+        <a href="#top" className="brand-mark">PORTFOLIO / พอร์ตโฟลิโอ</a>
         <nav className="nav-links">
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#activities">Activities</a>
-          <a href="#contact">Contact</a>
+          <a href="#about">About / เกี่ยวกับฉัน</a>
+          <a href="#skills">Skills / ทักษะ</a>
+          <a href="#projects">Projects / ผลงาน</a>
+          <a href="#activities">Activities / กิจกรรม</a>
+          <a href="#contact">Contact / ติดต่อ</a>
         </nav>
-        <a href="#contact" className="cta-pill">Book a View</a>
+        <a href="#contact" className="cta-pill">Contact Me / ติดต่อฉัน</a>
       </header>
 
       <section id="top" className="hero-grid">
         <div className="hero-copy">
-          <div className="eyebrow">Vintage Editorial / 01</div>
-          <h1>Phirapat Sutthapanya</h1>
-          <p>
-            A witty, confident landing page built with cream tones, precise geometry, and a point of view that never apologizes.
-          </p>
+          <div className="eyebrow">Bilingual Portfolio / พอร์ตโฟลิโอสองภาษา</div>
+          <h1>{profile.name}</h1>
+          <p className="hero-role">{profile.role}</p>
+          <p>{profile.summary}</p>
           <div className="hero-actions">
-            <a href="#pricing" className="btn btn-primary">See Plans</a>
-            <a href="#features" className="btn btn-secondary">Explore Style</a>
+            <a href="#projects" className="btn btn-primary">View Projects / ดูผลงาน</a>
+            <a href="#about" className="btn btn-secondary">About Me / เกี่ยวกับฉัน</a>
           </div>
         </div>
 
@@ -138,13 +145,14 @@ export default function Home() {
 
       <section id="about" className="section-block">
         <div className="section-heading">
-          <div className="eyebrow">About Me</div>
-          <h2>I make digital experiences that feel sharp, warm, and unmistakably human.</h2>
+          <div className="eyebrow">About Me / เกี่ยวกับฉัน</div>
+          <h2>I craft thoughtful digital experiences with a clear voice and a calm presence. / ฉันสร้างประสบการณ์ดิจิทัลที่ชัดเจน อบอุ่น และมีเอกลักษณ์.</h2>
         </div>
         <div className="about-grid">
           <p>
             I am a multidisciplinary designer and frontend builder who enjoys turning ideas into thoughtful, memorable interfaces.
             My work blends editorial taste, strong structure, and a clear sense of personality.
+            / ฉันเป็นนักออกแบบและนักพัฒนา Frontend ที่ชอบเปลี่ยนไอเดียให้กลายเป็นเว็บและประสบการณ์ดิจิทัลที่น่าจดจำและมีความหมาย.
           </p>
           <div className="chip-list">
             {aboutHighlights.map((item) => (
@@ -158,8 +166,8 @@ export default function Home() {
 
       <section id="skills" className="section-block">
         <div className="section-heading">
-          <div className="eyebrow">Skills</div>
-          <h2>Capabilities shaped by craft, curiosity, and clarity.</h2>
+          <div className="eyebrow">Skills / ทักษะ</div>
+          <h2>Capabilities shaped by craft, curiosity, and clarity. / ทักษะที่ถูกหล่อหลอมจากฝีมือ ความอยากรู้อยากเห็น และความชัดเจน.</h2>
         </div>
         <div className="chip-list">
           {skills.map((skill) => (
@@ -172,8 +180,8 @@ export default function Home() {
 
       <section id="projects" className="section-block">
         <div className="section-heading">
-          <div className="eyebrow">Projects</div>
-          <h2>Selected work with an editorial point of view.</h2>
+          <div className="eyebrow">Projects / ผลงาน</div>
+          <h2>Selected work with an editorial point of view. / ผลงานที่สะท้อนความคิดสร้างสรรค์และความตั้งใจในการออกแบบ.</h2>
         </div>
         <div className="card-grid">
           {projects.map((project) => (
@@ -190,8 +198,8 @@ export default function Home() {
 
       <section id="activities" className="section-block">
         <div className="section-heading">
-          <div className="eyebrow">Activities</div>
-          <h2>Work that keeps the practice alive and the voice evolving.</h2>
+          <div className="eyebrow">Activities / กิจกรรม</div>
+          <h2>Work that keeps the practice alive and the voice evolving. / กิจกรรมที่ช่วยให้ฝีมือและแรงบันดาลใจพัฒนาไปพร้อมกัน.</h2>
         </div>
         <div className="timeline-list">
           {activities.map((item) => (
@@ -208,8 +216,8 @@ export default function Home() {
 
       <section id="features" className="section-block">
         <div className="section-heading">
-          <div className="eyebrow">Features</div>
-          <h2>Not just pretty. Precisely persuasive.</h2>
+          <div className="eyebrow">Features / จุดเด่น</div>
+          <h2>Not just pretty. Precisely persuasive. / ไม่ใช่แค่ดูดี แต่ต้องสื่อสารได้อย่างมีประสิทธิภาพ.</h2>
         </div>
         <div className="card-grid">
           {features.map((feature) => (
@@ -224,8 +232,8 @@ export default function Home() {
 
       <section id="testimonials" className="section-block">
         <div className="section-heading">
-          <div className="eyebrow">Testimonials</div>
-          <h2>They call it memorable. We call it effective.</h2>
+          <div className="eyebrow">Testimonials / ข้อคิดเห็น</div>
+          <h2>They call it memorable. We call it effective. / คนอื่นอาจเรียกว่าจดจำได้ แต่เราเห็นว่ามันมีผลลัพธ์จริง.</h2>
         </div>
         <div className="card-grid testimonial-grid">
           {testimonials.map((item) => (
@@ -242,8 +250,8 @@ export default function Home() {
 
       <section id="pricing" className="section-block">
         <div className="section-heading">
-          <div className="eyebrow">Pricing</div>
-          <h2>Choose the edition that suits your momentum.</h2>
+          <div className="eyebrow">Pricing / ราคา</div>
+          <h2>Choose the edition that suits your momentum. / เลือกตัวเลือกที่เหมาะกับความต้องการของคุณ.</h2>
         </div>
         <div className="card-grid pricing-grid">
           {tiers.map((tier) => (
@@ -258,13 +266,13 @@ export default function Home() {
       </section>
 
       <section id="contact" className="final-cta">
-        <div className="eyebrow">Final Note</div>
-        <h2>Ready to make your brand feel impossible to ignore?</h2>
-        <a href="mailto:hello@atelier.com" className="btn btn-primary">Start the Conversation</a>
+        <div className="eyebrow">Contact / ติดต่อ</div>
+        <h2>Ready to make your brand feel impossible to ignore? / พร้อมให้แบรนด์ของคุณโดดเด่นและจดจำได้ไหม?</h2>
+        <a href={`mailto:${profile.email}`} className="btn btn-primary">Start the Conversation / เริ่มพูดคุย</a>
       </section>
 
       <footer className="footer">
-        <div className="footer-brand">© 2026 Atelier</div>
+        <div className="footer-brand">© 2026 {profile.name}</div>
         <div className="footer-links">
           <a href="#">Privacy</a>
           <a href="#">Terms</a>
