@@ -114,7 +114,7 @@ export default function Home() {
       <section id="top" className="hero-grid">
         <div className="hero-copy">
           <div className="eyebrow">Vintage Editorial / 01</div>
-          <h1>Make your first impression feel like an issue worth reading.</h1>
+          <h1>Phirapat Sutthapanya</h1>
           <p>
             A witty, confident landing page built with cream tones, precise geometry, and a point of view that never apologizes.
           </p>
