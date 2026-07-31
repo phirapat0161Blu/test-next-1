@@ -1,37 +1,26 @@
-// app/layout.tsx
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from 'next';
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: "My Website",
-  description: "Website by pipibluu suenami",
+  title: 'Your Portfolio — Creative Developer',
+  description: 'A clean portfolio website layout designed for personal branding, projects, skills, and contact information.',
+  keywords: ['portfolio', 'developer portfolio', 'frontend developer', 'ui design'],
+  openGraph: {
+    title: 'Your Portfolio — Creative Developer',
+    description: 'A clean portfolio website layout designed for personal branding, projects, skills, and contact information.',
+    type: 'website',
+  },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="th">
+    <html lang="en">
       <head>
-        {/* Bootstrap CSS */}
-        <link 
-          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
-          rel="stylesheet"
-        />
-        <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
-        </link>
+        <meta charSet="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#F9F9F9" />
       </head>
-      <body>
-        <div className="d-flex flex-column min-vh-100">
-          {children}
-        </div>
-        {/* Bootstrap JS */}
-        <script 
-          src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        ></script>
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
